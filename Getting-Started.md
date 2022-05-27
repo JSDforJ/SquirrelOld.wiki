@@ -1,8 +1,8 @@
-## Setup
-
 ### Requirements
 - [Visual Studio 2022](https://visualstudio.com) (not strictly required, however included setup scripts only support this)
 - [Vulkan SDK](https://vulkan.lunarg.com/sdk/home#windows) (preferably a recent version)
+
+## Setup
 
 Clone the repo with `git clone --recursive https://github.com/Window5000/Squirrel.git`
 
