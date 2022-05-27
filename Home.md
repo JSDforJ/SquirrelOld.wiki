@@ -1,2 +1,2 @@
-- [Getting Started](#Getting-Started)
+- [Getting Started](https://github.com/Window5000/Squirrel/wiki/Getting-Started)
   - [Setup](#Setup)
