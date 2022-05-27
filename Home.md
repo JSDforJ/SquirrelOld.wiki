@@ -21,4 +21,5 @@ Currently supports Windows - with macOS and Linux support planned. Setup scripts
 
 
 Now look at my beautiful logo:
+
 ![SquirrelLogoSVG](https://github.com/Window5000/Squirrel/blob/master/Squirrel/icons/Squirrel.svg)
