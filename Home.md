@@ -2,6 +2,7 @@
 - [Getting Started](https://github.com/Window5000/Squirrel/wiki/Getting-Started)
   - [Setup](https://github.com/Window5000/Squirrel/wiki/Getting-Started#setup)
 - [Squirrel Functions](https://github.com/Window5000/Squirrel/wiki/Squirrel-Functions)
+  - [SquirrelConf.h](https://github.com/Window5000/Squirrel/wiki/Squirrel-Functions#squirrelconf.h)
 
 ## About
 
