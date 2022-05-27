@@ -21,4 +21,4 @@ Currently supports Windows - with macOS and Linux support planned. Setup scripts
 
 
 Now look at my beautiful logo:
-![SquirrelLogoSVG](Squirrel/icons/Squirrel.svg)
+![SquirrelLogoSVG](/Squirrel/icons/Squirrel.png?raw=true "SquirrelLogo")
