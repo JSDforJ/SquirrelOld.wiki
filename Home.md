@@ -18,9 +18,3 @@ Currently supports Windows - with macOS and Linux support planned. Setup scripts
 
 #### Additional
 - Walnut uses the [Roboto](https://fonts.google.com/specimen/Roboto) font ([Apache License, Version 2.0](https://www.apache.org/licenses/LICENSE-2.0))
-
-<br>
-
-#### Now look at my beautiful logo:
-
-![SquirrelLogoSVG](https://github.com/Window5000/Squirrel/blob/master/Squirrel/icons/Squirrel.svg)
